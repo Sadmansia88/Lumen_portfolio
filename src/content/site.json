@@ -1,37 +1,36 @@
 {
-  "name": "Elias Varo",
+  "name": "Siam",
   "role": "Photographer & Cinematographer",
-  "tagline": "Turning visual moments into timeless stories.",
+  "tagline": "Your Story My Vision",
   "headline": [
     "Capturing moments.",
     "Creating stories."
   ],
-  "base": "Lisbon · Dhaka · Worldwide",
-  "email": "studio@eliasvaro.com",
-  "phone": "+351 912 000 000",
+  "base": "Daffodil Smart CIty · Dhaka · Bangladesh",
+  "email": "sadmansiam158@gmail.com",
+  "phone": "01715030594",
   "availability": "Booking commissions from March 2027",
-  "heroVideo": "/media/video/hero.mp4",
   "heroPoster": "/media/img/landscape-1.jpg",
-  "showreel": "",
+  "heroVideo": "/media/video/hero.mp4",
   "intro": "I make photographs and films about people at the edge of a moment — the breath before a vow, the last song of a long night, the face that forgets the camera is there.",
   "vision": "Light is the first character in everything I shoot. I work slowly, with small crews and long conversations, so that what ends up on screen feels found rather than staged. Whether it is a portrait, a wedding or a brand film, the goal is the same: an image that still holds weight ten years from now.",
   "socials": [
     {
       "label": "Instagram",
-      "href": "https://instagram.com/",
-      "handle": "@eliasvaro",
+      "href": "https://www.instagram.com/shadman_siam?cnvx=MWR1bHg3amJnazZ0OQ==",
+      "handle": "@shadman_siam",
       "icon": "instagram"
     },
     {
-      "label": "Vimeo",
-      "href": "https://vimeo.com/",
-      "handle": "vimeo.com/eliasvaro",
-      "icon": "vimeo"
+      "label": "Facebook",
+      "href": "https://www.facebook.com/share/1CaFBrvjRo/",
+      "handle": "Sadman Al Siam",
+      "icon": "facebook"
     },
     {
       "label": "YouTube",
-      "href": "https://youtube.com/",
-      "handle": "Varo Films",
+      "href": "https://youtube.com/@cinematography_69?si=dfnO4t-KFSo-xHjO",
+      "handle": "Cinematic_Vibe",
       "icon": "youtube"
     },
     {
@@ -41,6 +40,5 @@
       "icon": "facebook"
     }
   ],
-  "formEndpoint": "",
   "footerNote": "All names, projects, images and clips are sample content — replace them in content.js."
 }
