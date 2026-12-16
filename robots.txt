@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sadmansia88.github.io/Lumen_portfolio/sitemap.xml
