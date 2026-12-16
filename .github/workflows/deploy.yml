@@ -34,11 +34,21 @@ jobs:
       - name: Build
         working-directory: site
         run: |
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          REPO="${{ github.event.repository.name }}"
+          if [ -f public/CNAME ]; then
+            export SITE_URL="https://$(head -1 public/CNAME | tr -d '[:space:]')/" VITE_BASE=/
+          elif [ "$(echo "$REPO" | tr '[:upper:]' '[:lower:]')" = "$OWNER.github.io" ]; then
+            export SITE_URL="https://$OWNER.github.io/" VITE_BASE=/
+          else
+            export SITE_URL="https://$OWNER.github.io/$REPO/" VITE_BASE="/$REPO/"
+          fi
+          echo "Site URL: $SITE_URL"
           npm ci
           node tools/optimize-images.mjs
           npm run build
+          node tools/prerender-routes.mjs
         env:
-          VITE_BASE: ./
           VITE_FORM_ENDPOINT: ${{ secrets.VITE_FORM_ENDPOINT }}
 
       - name: Publish to gh-pages

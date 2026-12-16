@@ -42,6 +42,7 @@ content:
               values: [instagram, facebook, youtube, vimeo]
       - { name: formEndpoint, label: "Contact form endpoint (Formspree link)", type: string }
       - { name: footerNote, label: "Footer note (leave empty when done)", type: string }
+      - { name: googleVerification, label: "Google Search Console code (paste the meta tag or just its code)", type: string }
 
   # ───────────────────────── About page ─────────────────────────
   - name: about
