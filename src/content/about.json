@@ -1,0 +1,133 @@
+{
+  "portrait": {
+    "photo": "/media/img/portrait-4.jpg",
+    "caption": "Self-portrait, Alfama studio, 2025"
+  },
+  "secondary": {
+    "photo": "/media/img/interior-3.jpg",
+    "caption": "On set — Night Ferry, 2025"
+  },
+  "intro": "I grew up between two cities and learned early that a place is mostly its light. I started with a borrowed film camera at sixteen, photographing the neighbours on my street, and I still shoot the same way: close, patient and on the side of the person in front of the lens.",
+  "journey": [
+    {
+      "year": "2012",
+      "text": "First paid work — portraits for musicians on the Lisbon club circuit, shot on a second-hand Canon AE-1."
+    },
+    {
+      "year": "2015",
+      "text": "Assistant to a documentary DP; two years of loading magazines, rigging lights and learning when not to roll."
+    },
+    {
+      "year": "2018",
+      "text": "First music video as director of photography. Started splitting the year between stills and motion."
+    },
+    {
+      "year": "2021",
+      "text": "Opened a small studio in Alfama. Began shooting weddings with the same crew and grade as narrative work."
+    },
+    {
+      "year": "2024",
+      "text": "Shot the short film Salt Hours and the documentary Tide Workers; moved into brand films for slow-fashion labels."
+    }
+  ],
+  "photography": "Over a decade of portrait, wedding, editorial and travel work for private clients, independent magazines and musicians. I mostly shoot with available light and a single shaped source, and I deliver every gallery hand-graded rather than batch-processed.",
+  "cinematography": "Director of photography on music videos, short and narrative films, documentaries and commercials. Comfortable as a one-person crew on documentary work, or leading camera and lighting departments of up to twelve on set.",
+  "philosophy": [
+    {
+      "title": "Light before lens",
+      "text": "I scout for where the light falls before I decide on a frame. The right window beats the most expensive glass."
+    },
+    {
+      "title": "Stay with people",
+      "text": "The best frames arrive after the posing stops. I build in time to wait for them."
+    },
+    {
+      "title": "Grade with restraint",
+      "text": "Colour should serve memory, not fashion. I grade for skin, shadow and the way a place actually felt."
+    }
+  ],
+  "approach": [
+    {
+      "step": "Listen",
+      "text": "A long first call about the story, the people and the references you love — and the ones you do not."
+    },
+    {
+      "step": "Shape",
+      "text": "A written treatment or shot plan with mood frames, locations, light timing and a realistic schedule."
+    },
+    {
+      "step": "Shoot",
+      "text": "Small, calm crews. On documentary and wedding days I work quietly enough to disappear."
+    },
+    {
+      "step": "Finish",
+      "text": "Edit, colour and sound handled in-house or with long-time collaborators, delivered for every screen you need."
+    }
+  ],
+  "equipment": [
+    {
+      "group": "Cinema",
+      "items": [
+        "ARRI Alexa Mini LF",
+        "Sony FX6 (documentary)",
+        "Atlas Orion anamorphics",
+        "Cooke Panchro/i Classic primes"
+      ]
+    },
+    {
+      "group": "Stills",
+      "items": [
+        "Leica M11 + 35mm Summilux",
+        "Fujifilm GFX 100 II",
+        "Mamiya RZ67 (film portraits)",
+        "Hasselblad 80mm f/2.8"
+      ]
+    },
+    {
+      "group": "Light & grip",
+      "items": [
+        "Aputure 600d + Light Dome",
+        "Astera Titan tubes",
+        "DJI RS 4 Pro",
+        "Easyrig Vario 5"
+      ]
+    },
+    {
+      "group": "Post",
+      "items": [
+        "DaVinci Resolve Studio",
+        "Capture One",
+        "Lightroom Classic",
+        "Adobe Premiere Pro"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "figure": "12",
+      "label": "years behind the camera"
+    },
+    {
+      "figure": "140+",
+      "label": "weddings and private commissions"
+    },
+    {
+      "figure": "38",
+      "label": "music videos and short films"
+    },
+    {
+      "figure": "6",
+      "label": "festival selections for Salt Hours"
+    }
+  ],
+  "collaborations": [
+    "Maré Records",
+    "Atelier Norte",
+    "Casa Ofício",
+    "Lumen Quarterly",
+    "Kite & Anchor",
+    "Sabor Coffee Roasters",
+    "Teatro Pequeno",
+    "Ninth Wave Films"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "photoCategories": [
+    {
+      "slug": "portrait",
+      "title": "Portrait",
+      "cover": "/media/img/portrait-1.jpg",
+      "description": "Faces in shaped light — musicians, makers and people who rarely sit for a camera."
+    },
+    {
+      "slug": "street",
+      "title": "Street",
+      "cover": "/media/img/street-1.jpg",
+      "description": "Night walks through wet cities, chasing neon, strangers and the half-second before they turn."
+    },
+    {
+      "slug": "wedding",
+      "title": "Wedding",
+      "cover": "/media/img/wedding-1.jpg",
+      "description": "Unhurried, honest coverage of the day as it was — the nerves, the tears, the last dance."
+    },
+    {
+      "slug": "event",
+      "title": "Event",
+      "cover": "/media/img/event-1.jpg",
+      "description": "Concerts, launches and festivals, shot from the pit and the back row alike."
+    },
+    {
+      "slug": "fashion-editorial",
+      "title": "Fashion & Editorial",
+      "cover": "/media/img/fashion-1.jpg",
+      "description": "Hard light, long shadows and clothes that move — editorials for independent labels and magazines."
+    },
+    {
+      "slug": "travel-landscape",
+      "title": "Travel & Landscape",
+      "cover": "/media/img/landscape-1.jpg",
+      "description": "Ridgelines at last light and coastlines in fog, from the Atlantic edge to the tea hills of Sylhet."
+    },
+    {
+      "slug": "conceptual",
+      "title": "Conceptual",
+      "cover": "/media/img/concept-1.jpg",
+      "description": "Staged images about scale, solitude and time, built in-camera with minimal retouching."
+    },
+    {
+      "slug": "lifestyle",
+      "title": "Lifestyle",
+      "cover": "/media/img/lifestyle-1.jpg",
+      "description": "Quiet domestic scenes for brands that want warmth without the stock-photo shine."
+    },
+    {
+      "slug": "product",
+      "title": "Product",
+      "cover": "/media/img/product-1.jpg",
+      "description": "Objects lit like portraits — bottles, ceramics and small-batch goods with a story."
+    }
+  ],
+  "filmCategories": [
+    {
+      "slug": "music-video",
+      "title": "Music Videos",
+      "cover": "/media/img/music-1.jpg",
+      "description": "Haze, colour and movement cut to rhythm for independent artists and labels."
+    },
+    {
+      "slug": "short-film",
+      "title": "Short Films",
+      "cover": "/media/img/road-1.jpg",
+      "description": "Compact stories with room to breathe, shot for festivals and online premieres."
+    },
+    {
+      "slug": "narrative",
+      "title": "Narrative Films",
+      "cover": "/media/img/interior-1.jpg",
+      "description": "Long-form drama where light carries the emotional weight of each scene."
+    },
+    {
+      "slug": "model",
+      "title": "Model Cinematography",
+      "cover": "/media/img/model-1.jpg",
+      "description": "Motion portfolios and casting films that show how a person moves, not only how they look."
+    },
+    {
+      "slug": "fashion-film",
+      "title": "Fashion Films",
+      "cover": "/media/img/fashion-4.jpg",
+      "description": "Seasonal films for labels that want texture, mood and garments in motion."
+    },
+    {
+      "slug": "commercial",
+      "title": "Brand Commercials",
+      "cover": "/media/img/product-3.jpg",
+      "description": "Cinematic spots for brands with something real to say about how they make things."
+    },
+    {
+      "slug": "documentary",
+      "title": "Documentary",
+      "cover": "/media/img/desert-1.jpg",
+      "description": "Observational films made with small crews and a lot of time on location."
+    },
+    {
+      "slug": "event-film",
+      "title": "Event Films",
+      "cover": "/media/img/event-2.jpg",
+      "description": "Recap films and wedding features that play like short cinema, not highlight reels."
+    },
+    {
+      "slug": "experimental",
+      "title": "Experimental & Visual",
+      "cover": "/media/img/streaks-1.jpg",
+      "description": "In-camera light painting, long exposures and visual pieces for screens and stages."
+    }
+  ]
+}

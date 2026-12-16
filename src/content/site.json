@@ -1,0 +1,46 @@
+{
+  "name": "Elias Varo",
+  "role": "Photographer & Cinematographer",
+  "tagline": "Turning visual moments into timeless stories.",
+  "headline": [
+    "Capturing moments.",
+    "Creating stories."
+  ],
+  "base": "Lisbon · Dhaka · Worldwide",
+  "email": "studio@eliasvaro.com",
+  "phone": "+351 912 000 000",
+  "availability": "Booking commissions from March 2027",
+  "heroVideo": "/media/video/hero.mp4",
+  "heroPoster": "/media/img/landscape-1.jpg",
+  "showreel": "",
+  "intro": "I make photographs and films about people at the edge of a moment — the breath before a vow, the last song of a long night, the face that forgets the camera is there.",
+  "vision": "Light is the first character in everything I shoot. I work slowly, with small crews and long conversations, so that what ends up on screen feels found rather than staged. Whether it is a portrait, a wedding or a brand film, the goal is the same: an image that still holds weight ten years from now.",
+  "socials": [
+    {
+      "label": "Instagram",
+      "href": "https://instagram.com/",
+      "handle": "@eliasvaro",
+      "icon": "instagram"
+    },
+    {
+      "label": "Vimeo",
+      "href": "https://vimeo.com/",
+      "handle": "vimeo.com/eliasvaro",
+      "icon": "vimeo"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://youtube.com/",
+      "handle": "Varo Films",
+      "icon": "youtube"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://facebook.com/",
+      "handle": "Elias Varo Studio",
+      "icon": "facebook"
+    }
+  ],
+  "formEndpoint": "",
+  "footerNote": "All names, projects, images and clips are sample content — replace them in content.js."
+}

@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* ── Design tokens (60 · 30 · 10) ───────────────────────────── */
+@theme {
+  --color-ink: #101010;        /* 60%  primary background  */
+  --color-obsidian: #181818;   /*      secondary background */
+  --color-ivory: #F4F0E8;      /* 30%  primary text & surfaces */
+  --color-mute: #A5A19A;       /*      secondary text */
+  --color-gold: #C6A56B;       /* 10%  accent */
+  --color-wine: #642F38;       /*      alternative accent */
+  --color-line: rgb(244 240 232 / 0.12);
+
+  --font-display: "Instrument Serif", "Times New Roman", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-cine: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html { background: var(--color-ink); color-scheme: dark; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-stopped { overflow: hidden; }
+  body {
+    margin: 0; background: var(--color-ink); color: var(--color-ivory);
+    font-family: var(--font-sans); font-size: 16px; line-height: 1.6;
+    -webkit-font-smoothing: antialiased; overflow-x: clip;
+  }
+  * { min-width: 0; }
+  ::selection { background: var(--color-gold); color: var(--color-ink); }
+  img, video { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  :focus-visible { outline: 1.5px solid var(--color-gold); outline-offset: 4px; border-radius: 2px; }
+  button { cursor: pointer; font: inherit; color: inherit; background: none; border: 0; }
+  input, textarea, select { font: inherit; font-size: 16px; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 56px); }
+  .display { font-family: var(--font-display); font-weight: 400; line-height: 0.95; letter-spacing: -0.01em; }
+  .eyebrow { font-size: 13px; color: var(--color-mute); letter-spacing: 0.02em; }
+  .lead { font-size: clamp(19px, 1.6vw, 24px); line-height: 1.5; color: var(--color-ivory); }
+  .muted { color: var(--color-mute); }
+  .hairline { border-color: var(--color-line); }
+
+  /* film grain over the whole site — one fixed layer, no repaint cost */
+  .grain::after {
+    content: ""; position: fixed; inset: -50%; z-index: 90; pointer-events: none; opacity: 0.06;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    animation: grain 1.2s steps(6) infinite;
+  }
+  @keyframes grain {
+    0%, 100% { transform: translate(0, 0); } 20% { transform: translate(-3%, 2%); } 40% { transform: translate(2%, -3%); }
+    60% { transform: translate(-2%, -1%); } 80% { transform: translate(3%, 3%); }
+  }
+
+  .link-underline { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .6s var(--ease-out-expo); }
+  .link-underline:hover, .link-underline:focus-visible { background-size: 100% 1px; }
+
+  .scroll-x { overflow-x: auto; scrollbar-width: none; }
+  .scroll-x::-webkit-scrollbar { display: none; }
+
+  .field { width: 100%; background: transparent; border: 0; border-bottom: 1px solid var(--color-line); padding: 14px 0; color: var(--color-ivory); transition: border-color .3s; border-radius: 0; }
+  .field:focus { outline: none; border-color: var(--color-gold); }
+  .field::placeholder { color: rgb(165 161 154 / 0.6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

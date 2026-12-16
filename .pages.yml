@@ -1,0 +1,230 @@
+# Pages CMS — a simple editor for this site: https://app.pagescms.org
+# Sign in with GitHub, open this repository, edit the forms, press Save.
+# The site rebuilds itself on every save (GitHub Actions → GitHub Pages).
+
+media:
+  input: public/media/img
+  output: /media/img
+
+content:
+  # ───────────────────────── Your details ─────────────────────────
+  - name: site
+    label: "১. আপনার তথ্য (Your details)"
+    type: file
+    path: src/content/site.json
+    format: json
+    fields:
+      - { name: name, label: "Name — আপনার নাম", type: string, required: true }
+      - { name: role, label: "Role — পেশা", type: string }
+      - { name: tagline, label: "Tagline — এক লাইনের পরিচয়", type: string }
+      - { name: headline, label: "Hero headline (2 lines)", type: string, list: { min: 2, max: 2 } }
+      - { name: base, label: "City / based in — শহর", type: string }
+      - { name: email, label: "Email", type: string }
+      - { name: phone, label: "Phone", type: string }
+      - { name: availability, label: "Availability note", type: string }
+      - { name: heroPoster, label: "Hero image (shows before the video loads)", type: image }
+      - { name: heroVideo, label: "Hero background video (mp4 path, e.g. /media/video/hero.mp4)", type: string }
+      - { name: showreel, label: "Showreel link (YouTube / Vimeo) — Play showreel button", type: string }
+      - { name: intro, label: "Intro sentence (home page)", type: text }
+      - { name: vision, label: "Creative vision (home page)", type: text }
+      - name: socials
+        label: "Social links"
+        type: object
+        list: true
+        fields:
+          - { name: label, label: "Name", type: string }
+          - { name: href, label: "Link (https://…)", type: string }
+          - { name: handle, label: "Handle", type: string }
+          - name: icon
+            label: Icon
+            type: select
+            options:
+              values: [instagram, facebook, youtube, vimeo]
+      - { name: formEndpoint, label: "Contact form endpoint (Formspree link)", type: string }
+      - { name: footerNote, label: "Footer note (leave empty when done)", type: string }
+
+  # ───────────────────────── About page ─────────────────────────
+  - name: about
+    label: "২. About পেজ"
+    type: file
+    path: src/content/about.json
+    format: json
+    fields:
+      - name: portrait
+        label: "Your portrait"
+        type: object
+        fields:
+          - { name: photo, label: Photo, type: image }
+          - { name: caption, label: Caption, type: string }
+      - name: secondary
+        label: "Second photo (behind the scenes)"
+        type: object
+        fields:
+          - { name: photo, label: Photo, type: image }
+          - { name: caption, label: Caption, type: string }
+      - { name: intro, label: "Personal introduction", type: text }
+      - name: journey
+        label: "Creative journey (timeline)"
+        type: object
+        list: true
+        fields:
+          - { name: year, label: Year, type: string }
+          - { name: text, label: What happened, type: text }
+      - { name: photography, label: "Photography experience", type: text }
+      - { name: cinematography, label: "Cinematography experience", type: text }
+      - name: philosophy
+        label: "Artistic philosophy"
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - name: approach
+        label: "Creative approach (steps)"
+        type: object
+        list: true
+        fields:
+          - { name: step, label: Step, type: string }
+          - { name: text, label: Text, type: text }
+      - name: equipment
+        label: "Equipment & tools"
+        type: object
+        list: true
+        fields:
+          - { name: group, label: "Group (Cinema, Stills…)", type: string }
+          - { name: items, label: Items, type: string, list: true }
+      - name: achievements
+        label: "Experience & achievements (numbers)"
+        type: object
+        list: true
+        fields:
+          - { name: figure, label: "Number (e.g. 120+)", type: string }
+          - { name: label, label: "Label", type: string }
+      - { name: collaborations, label: "Collaborations (brands, clients)", type: string, list: true }
+
+  # ───────────────────────── Projects ─────────────────────────
+  - name: projects
+    label: "৩. প্রজেক্ট — ছবি ও ভিডিও (Projects)"
+    type: file
+    path: src/content/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Title — প্রজেক্টের নাম", type: string, required: true }
+          - { name: slug, label: "Link name (english, no spaces, unique — e.g. rahim-wedding)", type: string, required: true }
+          - name: type
+            label: "Photo or film?"
+            type: select
+            options:
+              values:
+                - { value: photo, label: "Photo — ছবি" }
+                - { value: film, label: "Film — ভিডিও" }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - { value: portrait, label: "Photo — Portrait" }
+                - { value: street, label: "Photo — Street" }
+                - { value: wedding, label: "Photo — Wedding" }
+                - { value: event, label: "Photo — Event" }
+                - { value: fashion-editorial, label: "Photo — Fashion & Editorial" }
+                - { value: travel-landscape, label: "Photo — Travel & Landscape" }
+                - { value: conceptual, label: "Photo — Conceptual" }
+                - { value: lifestyle, label: "Photo — Lifestyle" }
+                - { value: product, label: "Photo — Product" }
+                - { value: music-video, label: "Film — Music Videos" }
+                - { value: short-film, label: "Film — Short Films" }
+                - { value: narrative, label: "Film — Narrative Films" }
+                - { value: model, label: "Film — Model Cinematography" }
+                - { value: fashion-film, label: "Film — Fashion Films" }
+                - { value: commercial, label: "Film — Brand Commercials" }
+                - { value: documentary, label: "Film — Documentary" }
+                - { value: event-film, label: "Film — Event Films" }
+                - { value: experimental, label: "Film — Experimental & Visual" }
+          - { name: featured, label: "Show on home page", type: boolean }
+          - { name: year, label: Year, type: number }
+          - { name: location, label: Location, type: string }
+          - { name: client, label: Client, type: string }
+          - { name: role, label: "My role", type: string }
+          - { name: summary, label: "Short summary (one line)", type: text }
+          - { name: cover, label: "Cover photo", type: image }
+          - { name: video, label: "Video link (YouTube / Vimeo) — films only", type: string }
+          - { name: duration, label: "Runtime (e.g. 3:45)", type: string }
+          - { name: equipment, label: "Kit (short, e.g. Sony FX6 · 35mm)", type: string }
+          - { name: overview, label: Overview, type: text }
+          - { name: concept, label: "Creative concept", type: text }
+          - { name: story, label: "Story behind the project", type: text }
+          - { name: responsibilities, label: "Responsibilities", type: string, list: true }
+          - name: production
+            label: "Production details"
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Label (Camera, Lenses…)", type: string }
+              - { name: value, label: Value, type: string }
+          - name: credits
+            label: Credits
+            type: object
+            list: true
+            fields:
+              - { name: role, label: Role, type: string }
+              - { name: name, label: Name, type: string }
+          - name: gallery
+            label: "Gallery photos — ছবি যোগ করুন"
+            type: object
+            list: true
+            fields:
+              - { name: photo, label: Photo, type: image }
+              - { name: caption, label: Caption, type: string }
+
+  # ───────────────────────── Categories ─────────────────────────
+  - name: categories
+    label: "৪. ক্যাটাগরি কভার ও বর্ণনা"
+    type: file
+    path: src/content/categories.json
+    format: json
+    fields:
+      - name: photoCategories
+        label: "Photography categories"
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Slug (don't change)", type: string }
+          - { name: title, label: Title, type: string }
+          - { name: cover, label: Cover, type: image }
+          - { name: description, label: Description, type: text }
+      - name: filmCategories
+        label: "Film categories"
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Slug (don't change)", type: string }
+          - { name: title, label: Title, type: string }
+          - { name: cover, label: Cover, type: image }
+          - { name: description, label: Description, type: text }
+
+  # ───────────────────────── Services ─────────────────────────
+  - name: services
+    label: "৫. সার্ভিস ও দাম (Services)"
+    type: file
+    path: src/content/services.json
+    format: json
+    fields:
+      - name: services
+        label: Services
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "ID (english, no spaces)", type: string }
+          - { name: title, label: Title, type: string }
+          - { name: image, label: Image, type: image }
+          - { name: from, label: "Price (e.g. From ৳15,000)", type: string }
+          - { name: text, label: Description, type: text }
+          - { name: includes, label: "What's included", type: string, list: true }
+      - { name: projectTypes, label: "Contact form: project types", type: string, list: true }
+      - { name: budgets, label: "Contact form: budget ranges", type: string, list: true }

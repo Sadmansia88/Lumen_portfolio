@@ -1,0 +1,119 @@
+{
+  "services": [
+    {
+      "slug": "portrait",
+      "title": "Portrait Photography",
+      "image": "/media/img/portrait-2.jpg",
+      "from": "From €450",
+      "text": "Personal, press and artist portraits in studio or on location, shaped with natural light or a single source. Includes a pre-shoot call and a hand-graded selection.",
+      "includes": [
+        "2–3 hour session",
+        "20 graded images",
+        "Print-ready files"
+      ]
+    },
+    {
+      "slug": "event",
+      "title": "Event Photography",
+      "image": "/media/img/event-3.jpg",
+      "from": "From €900",
+      "text": "Concerts, launches, conferences and private celebrations covered discreetly, with same-night selects available for press and social.",
+      "includes": [
+        "Half or full day",
+        "Same-night selects",
+        "Online gallery"
+      ]
+    },
+    {
+      "slug": "wedding",
+      "title": "Wedding Photography",
+      "image": "/media/img/wedding-2.jpg",
+      "from": "From €2,800",
+      "text": "Unhurried, documentary coverage of the whole day, from getting ready to the last dance. Optional second shooter and heirloom album.",
+      "includes": [
+        "Up to 14 hours",
+        "Second shooter option",
+        "Linen album option"
+      ]
+    },
+    {
+      "slug": "cinematography",
+      "title": "Cinematography",
+      "image": "/media/img/interior-2.jpg",
+      "from": "Day rate on request",
+      "text": "Director of photography for narrative, documentary and branded work — look development, camera and lighting design, and colour supervision.",
+      "includes": [
+        "Treatment & look book",
+        "Camera / lighting package",
+        "Grade supervision"
+      ]
+    },
+    {
+      "slug": "music-video",
+      "title": "Music Video Production",
+      "image": "/media/img/music-3.jpg",
+      "from": "From €3,500",
+      "text": "Concept to delivery for artists and labels: treatment, crew, location, shoot, edit and grade, sized to the release and the budget.",
+      "includes": [
+        "Treatment",
+        "Crew & kit",
+        "Edit, grade, vertical cut-downs"
+      ]
+    },
+    {
+      "slug": "short-film",
+      "title": "Short Film Production",
+      "image": "/media/img/road-2.jpg",
+      "from": "Project based",
+      "text": "Camera and lighting departments for short films and festival projects, with experience on car rigs, night exteriors and tight schedules.",
+      "includes": [
+        "Pre-production & tests",
+        "Camera department",
+        "Festival deliverables"
+      ]
+    },
+    {
+      "slug": "commercial",
+      "title": "Commercial Video Production",
+      "image": "/media/img/product-2.jpg",
+      "from": "From €5,000",
+      "text": "Brand films and spots for companies with a craft story to tell — from 15-second social cuts to two-minute hero films.",
+      "includes": [
+        "Creative & scripting",
+        "Production",
+        "All platform versions"
+      ]
+    },
+    {
+      "slug": "creative-direction",
+      "title": "Creative Direction",
+      "image": "/media/img/concept-2.jpg",
+      "from": "Project based",
+      "text": "Visual identity for campaigns, lookbooks and releases: concepts, mood boards, casting, styling teams and a consistent look across stills and motion.",
+      "includes": [
+        "Concept & mood boards",
+        "Team assembly",
+        "Stills + motion consistency"
+      ]
+    }
+  ],
+  "projectTypes": [
+    "Portrait",
+    "Wedding",
+    "Event",
+    "Fashion / Editorial",
+    "Music video",
+    "Short / narrative film",
+    "Commercial",
+    "Documentary",
+    "Creative direction",
+    "Something else"
+  ],
+  "budgets": [
+    "Under €2k",
+    "€2k – €5k",
+    "€5k – €15k",
+    "€15k +",
+    "Not sure yet"
+  ]
+}

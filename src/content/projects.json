@@ -1,0 +1,1278 @@
+{
+  "projects": [
+    {
+      "slug": "the-quiet-hours",
+      "type": "photo",
+      "category": "portrait",
+      "featured": true,
+      "title": "The Quiet Hours",
+      "year": 2025,
+      "location": "Lisbon, Portugal",
+      "client": "Personal series",
+      "role": "Photographer, lighting",
+      "summary": "Portraits of night-shift workers photographed at the end of their shift, in the first grey light of morning.",
+      "cover": "/media/img/portrait-1.jpg",
+      "overview": "Twenty-two portraits of nurses, bakers, taxi drivers and port crane operators, each made within fifteen minutes of clocking off. The series ran as a twelve-page feature in Lumen Quarterly.",
+      "concept": "People who work through the night are almost never photographed in their own light. I wanted to catch the strange tenderness of that hour: tired, unguarded, already half-way home.",
+      "story": "Most sitters were found through a single nurse at a city hospital who passed my note around the break room. We met in doorways and stairwells, with one small reflector and whatever dawn was doing that morning. Two sessions were lost to rain; one of the best frames came from the day we nearly cancelled.",
+      "responsibilities": [
+        "Concept and outreach",
+        "Photography and lighting",
+        "Sequencing and print edit",
+        "Colour grading"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Mamiya RZ67, Portra 400"
+        },
+        {
+          "label": "Light",
+          "value": "Available dawn light + 1 reflector"
+        },
+        {
+          "label": "Sessions",
+          "value": "22 over 9 weeks"
+        },
+        {
+          "label": "Published",
+          "value": "Lumen Quarterly, Issue 14"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Assistant",
+          "name": "Inês Moura"
+        },
+        {
+          "role": "Scans",
+          "name": "Lab Grão"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/portrait-1.jpg",
+          "caption": "Ana, ICU nurse — 6:12 am"
+        },
+        {
+          "photo": "/media/img/portrait-3.jpg",
+          "caption": "Rui, harbour crane operator"
+        },
+        {
+          "photo": "/media/img/portrait-2.jpg",
+          "caption": "Mariana, baker, Graça"
+        },
+        {
+          "photo": "/media/img/portrait-5.jpg",
+          "caption": "Jorge, night taxi, 31 years"
+        },
+        {
+          "photo": "/media/img/portrait-4.jpg",
+          "caption": "Sofia, after a double shift"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "after-rain",
+      "type": "photo",
+      "category": "street",
+      "featured": true,
+      "title": "After Rain",
+      "year": 2024,
+      "location": "Tokyo · Hong Kong · Lisbon",
+      "client": "Personal series",
+      "role": "Photographer",
+      "summary": "Three cities, one condition: the twenty minutes after a downpour, when every street becomes a mirror.",
+      "cover": "/media/img/street-1.jpg",
+      "overview": "An ongoing street series shot only in the window right after heavy rain. Neon doubles in the puddles, crowds thin out and the city briefly slows down.",
+      "concept": "Rain strips a city of its noise. I treat the wet ground as a second sky and compose for the reflection first, the figure second.",
+      "story": "I kept a weather app on alerts for months and walked out every time the radar turned purple. Most nights produced nothing. The frame of the lone figure in the long coat was the last exposure on a roll, taken from under a bus shelter in Sham Shui Po.",
+      "responsibilities": [
+        "Photography",
+        "Editing and sequencing",
+        "Exhibition printing"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Leica M11, 35mm Summilux"
+        },
+        {
+          "label": "Settings",
+          "value": "ƒ/1.4, 1/125, ISO 3200–6400"
+        },
+        {
+          "label": "Shown at",
+          "value": "Casa Ofício group show, 2024"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Prints",
+          "name": "Atelier Norte"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/street-1.jpg",
+          "caption": "Sham Shui Po, 11:40 pm"
+        },
+        {
+          "photo": "/media/img/street-2.jpg",
+          "caption": "Shinjuku back lanes"
+        },
+        {
+          "photo": "/media/img/street-3.jpg",
+          "caption": "Cais do Sodré, last tram"
+        },
+        {
+          "photo": "/media/img/street-4.jpg",
+          "caption": "Mong Kok crossing"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "leonor-and-tiago",
+      "type": "photo",
+      "category": "wedding",
+      "featured": false,
+      "title": "Leonor & Tiago",
+      "year": 2025,
+      "location": "Sintra, Portugal",
+      "client": "Private commission",
+      "role": "Lead photographer",
+      "summary": "A candle-lit quinta wedding where the reception ran into the fog of a Sintra night.",
+      "cover": "/media/img/wedding-1.jpg",
+      "overview": "Full-day coverage of an intimate wedding for sixty guests at a hillside quinta, from the bride getting ready to the last guests walking down to the cars at 2 am.",
+      "concept": "Leonor asked for no posed group photos and no flash. We agreed on a single brief: photograph the evening the way she would remember it.",
+      "story": "Fog rolled in during dinner and swallowed the garden lights into soft halos. Instead of fighting it, we moved the first dance outside and shot almost entirely into the glow.",
+      "responsibilities": [
+        "Pre-wedding consultation",
+        "Full-day coverage",
+        "Hand-graded gallery of 640 images",
+        "Heirloom album design"
+      ],
+      "production": [
+        {
+          "label": "Coverage",
+          "value": "14 hours"
+        },
+        {
+          "label": "Team",
+          "value": "2 photographers"
+        },
+        {
+          "label": "Delivery",
+          "value": "Online gallery + linen album"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Lead photographer",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Second shooter",
+          "name": "Inês Moura"
+        },
+        {
+          "role": "Planner",
+          "name": "Kite & Anchor Events"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/wedding-1.jpg",
+          "caption": "First dance in the fog"
+        },
+        {
+          "photo": "/media/img/wedding-2.jpg",
+          "caption": "Leonor, before the ceremony"
+        },
+        {
+          "photo": "/media/img/wedding-3.jpg",
+          "caption": "Toasts under the oak"
+        },
+        {
+          "photo": "/media/img/wedding-4.jpg",
+          "caption": "The walk back to the cars"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "mare-live",
+      "type": "photo",
+      "category": "event",
+      "featured": false,
+      "title": "Maré Live — Ten Years",
+      "year": 2024,
+      "location": "Lisbon, Portugal",
+      "client": "Maré Records",
+      "role": "Event photographer",
+      "summary": "A record label’s anniversary concert: nine acts, four hours and a sold-out room.",
+      "cover": "/media/img/event-1.jpg",
+      "overview": "Documentation of Maré Records’ ten-year anniversary show for press, artist socials and a commemorative zine printed the following month.",
+      "concept": "The label wanted the night to feel like the crowd’s memory, not a press kit. I split time between the pit, the balcony and backstage to build a full story of the room.",
+      "story": "The lighting designer let me sit in on the rehearsal so I knew every beam cue in advance. That is the only reason the frame of the singer inside the magenta wash exists — I was already in position two bars early.",
+      "responsibilities": [
+        "Live photography",
+        "Same-night selects for press",
+        "Zine edit"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Sony A1, 24–70 / 70–200 GM II"
+        },
+        {
+          "label": "Turnaround",
+          "value": "40 selects by 1 am"
+        },
+        {
+          "label": "Delivered",
+          "value": "310 images + zine layout"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Lighting design",
+          "name": "Teatro Pequeno"
+        },
+        {
+          "role": "Client",
+          "name": "Maré Records"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/event-1.jpg",
+          "caption": "Opening act, house lights down"
+        },
+        {
+          "photo": "/media/img/event-2.jpg",
+          "caption": "The full room from the balcony"
+        },
+        {
+          "photo": "/media/img/event-3.jpg",
+          "caption": "Backstage, 10 minutes to go"
+        },
+        {
+          "photo": "/media/img/event-4.jpg",
+          "caption": "Encore"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "atelier-norte-aw25",
+      "type": "photo",
+      "category": "fashion-editorial",
+      "featured": true,
+      "title": "Atelier Norte — AW25",
+      "year": 2025,
+      "location": "Porto, Portugal",
+      "client": "Atelier Norte",
+      "role": "Photographer, creative direction",
+      "summary": "A winter collection photographed with one hard light and the shadows of an empty textile mill.",
+      "cover": "/media/img/fashion-1.jpg",
+      "overview": "Lookbook and editorial for a slow-fashion label’s autumn/winter collection of heavy wool coats and hand-dyed knitwear.",
+      "concept": "The garments are made two streets from where the mill once ran. We shot inside it and let one hard source carve the silhouettes, so the clothes read as architecture.",
+      "story": "The mill had no power, so every light ran from batteries. We timed the day around the single window that took direct sun at 3 pm and finished the hero frames in the forty minutes it lasted.",
+      "responsibilities": [
+        "Creative direction",
+        "Photography and lighting",
+        "Casting with the label",
+        "Retouching and grade"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Fujifilm GFX 100 II, 80mm"
+        },
+        {
+          "label": "Light",
+          "value": "Aputure 600d, bare reflector"
+        },
+        {
+          "label": "Looks",
+          "value": "24"
+        },
+        {
+          "label": "Usage",
+          "value": "Lookbook, web, print campaign"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Styling",
+          "name": "Clara Bastos"
+        },
+        {
+          "role": "Hair & make-up",
+          "name": "Tomás Reis"
+        },
+        {
+          "role": "Model",
+          "name": "Amara D."
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/fashion-1.jpg",
+          "caption": "Look 07, wool overcoat"
+        },
+        {
+          "photo": "/media/img/fashion-2.jpg",
+          "caption": "Look 12"
+        },
+        {
+          "photo": "/media/img/fashion-3.jpg",
+          "caption": "Hand-dyed knit, look 19"
+        },
+        {
+          "photo": "/media/img/fashion-4.jpg",
+          "caption": "The mill floor"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "edge-of-the-atlantic",
+      "type": "photo",
+      "category": "travel-landscape",
+      "featured": true,
+      "title": "Edge of the Atlantic",
+      "year": 2023,
+      "location": "Azores · Madeira · Costa Vicentina",
+      "client": "Personal series",
+      "role": "Photographer",
+      "summary": "Ridgelines and sea cliffs on Portugal’s western edge, shot only in the last fifteen minutes of light.",
+      "cover": "/media/img/landscape-1.jpg",
+      "overview": "A landscape series built over three years of short trips to the Atlantic coast and islands, now available as limited-edition prints.",
+      "concept": "I wanted the layers of a ridge to read like a tonal scale — each hill one step darker — so the image is almost abstract until the sun gives it scale.",
+      "story": "On São Jorge I waited four evenings for cloud to clear the far ridge. It cleared for nine minutes on the fifth. Several frames in this series are from that single window.",
+      "responsibilities": [
+        "Photography",
+        "Edition printing",
+        "Print sales"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Fujifilm GFX 100 II"
+        },
+        {
+          "label": "Lenses",
+          "value": "45–100mm, 250mm"
+        },
+        {
+          "label": "Editions",
+          "value": "15 prints, edition of 10"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Printing",
+          "name": "Atelier Norte"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/landscape-1.jpg",
+          "caption": "São Jorge, last light"
+        },
+        {
+          "photo": "/media/img/landscape-2.jpg",
+          "caption": "Fajã dos Cubres, fog"
+        },
+        {
+          "photo": "/media/img/landscape-3.jpg",
+          "caption": "Costa Vicentina, dusk"
+        },
+        {
+          "photo": "/media/img/landscape-4.jpg",
+          "caption": "Pico from the ferry"
+        },
+        {
+          "photo": "/media/img/landscape-5.jpg",
+          "caption": "Ponta de São Lourenço"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "small-suns",
+      "type": "photo",
+      "category": "conceptual",
+      "featured": false,
+      "title": "Small Suns",
+      "year": 2024,
+      "location": "Studio, Lisbon",
+      "client": "Exhibition",
+      "role": "Concept, photography, set build",
+      "summary": "A hand-built glowing sphere and a lone figure: a short series about scale, isolation and hope.",
+      "cover": "/media/img/concept-1.jpg",
+      "overview": "A three-image conceptual series made entirely in-camera for a group exhibition on the theme of “distance”.",
+      "concept": "During long months alone I kept thinking about how a single lamp can become the centre of a room. I built that idea literally: a person and a small sun, nothing else.",
+      "story": "The sphere is a frosted acrylic globe with a dimmable LED inside, hung from fishing line. Everything else — the haze, the horizon line, the falloff — happened in camera. Retouching took less than an hour per frame.",
+      "responsibilities": [
+        "Concept",
+        "Set design and build",
+        "Photography and lighting"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Fujifilm GFX 100 II"
+        },
+        {
+          "label": "Build",
+          "value": "60cm acrylic globe, LED core"
+        },
+        {
+          "label": "Exhibited",
+          "value": "Casa Ofício, “Distance”, 2024"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Set build",
+          "name": "Rui Matos"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/concept-1.jpg",
+          "caption": "Small Sun I"
+        },
+        {
+          "photo": "/media/img/concept-2.jpg",
+          "caption": "Small Sun II"
+        },
+        {
+          "photo": "/media/img/concept-3.jpg",
+          "caption": "Small Sun III"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "slow-mornings",
+      "type": "photo",
+      "category": "lifestyle",
+      "featured": false,
+      "title": "Slow Mornings",
+      "year": 2025,
+      "location": "Alfama, Lisbon",
+      "client": "Sabor Coffee Roasters",
+      "role": "Photographer",
+      "summary": "A lifestyle campaign for a coffee roaster, shot in real apartments as the morning sun crossed the blinds.",
+      "cover": "/media/img/lifestyle-1.jpg",
+      "overview": "Campaign imagery for a small-batch roaster’s subscription launch, used across their site, packaging inserts and social channels.",
+      "concept": "Their customers drink coffee slowly, at home, before the day starts. So no studio sets — we photographed three real homes during the hour the light comes through the blinds.",
+      "story": "We booked the apartments for a week but shot only between 7 and 9 am. The rest of each day went to scouting where the blind shadows would land tomorrow.",
+      "responsibilities": [
+        "Location scouting",
+        "Photography",
+        "Art direction with the client"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Leica M11, 50mm"
+        },
+        {
+          "label": "Locations",
+          "value": "3 private homes"
+        },
+        {
+          "label": "Deliverables",
+          "value": "45 images, 3 crops each"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Props",
+          "name": "Clara Bastos"
+        },
+        {
+          "role": "Client",
+          "name": "Sabor Coffee Roasters"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/lifestyle-1.jpg",
+          "caption": "First cup, 7:20 am"
+        },
+        {
+          "photo": "/media/img/lifestyle-2.jpg",
+          "caption": "Window seat"
+        },
+        {
+          "photo": "/media/img/lifestyle-3.jpg",
+          "caption": "Kitchen, blinds half-drawn"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "oficio-vessels",
+      "type": "photo",
+      "category": "product",
+      "featured": false,
+      "title": "Casa Ofício — Vessels",
+      "year": 2024,
+      "location": "Studio, Lisbon",
+      "client": "Casa Ofício",
+      "role": "Photographer, lighting",
+      "summary": "Hand-thrown bottles and vessels lit with a single top light, like portraits of objects.",
+      "cover": "/media/img/product-1.jpg",
+      "overview": "Product photography for a ceramics studio’s online shop and printed catalogue — thirty pieces, each shot on the same plinth for consistency.",
+      "concept": "Every piece is one of a kind, so I treated each like a sitter: one key light from above, deep shadow, and the glaze doing the rest.",
+      "story": "Glaze is unforgiving — a highlight in the wrong place reads as a flaw. We built a black flag rig that let us move the reflection a few millimetres at a time for each piece.",
+      "responsibilities": [
+        "Lighting design",
+        "Photography",
+        "Retouching"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Fujifilm GFX 100 II, 120mm macro"
+        },
+        {
+          "label": "Light",
+          "value": "Single top softbox + flags"
+        },
+        {
+          "label": "Pieces",
+          "value": "30"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Photography",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Ceramics",
+          "name": "Casa Ofício"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/product-1.jpg",
+          "caption": "Amber bottle, ash glaze"
+        },
+        {
+          "photo": "/media/img/product-2.jpg",
+          "caption": "Oxblood vessel"
+        },
+        {
+          "photo": "/media/img/product-3.jpg",
+          "caption": "Celadon pour-over set"
+        }
+      ],
+      "video": "",
+      "duration": "",
+      "equipment": ""
+    },
+    {
+      "slug": "neon-tide",
+      "type": "film",
+      "category": "music-video",
+      "featured": true,
+      "title": "Neon Tide",
+      "year": 2025,
+      "location": "Lisbon, Portugal",
+      "client": "Ilha — Maré Records",
+      "role": "Director of photography",
+      "duration": "3:48",
+      "summary": "A one-location music video built from smoke, a single performer and nine moving lights.",
+      "cover": "/media/img/music-1.jpg",
+      "video": "/media/video/music-video.mp4",
+      "overview": "Official video for Ilha’s single “Neon Tide”. One empty warehouse, one performer and a lighting rig that changes colour on every chorus.",
+      "concept": "The song is about being alone in a crowded room. We removed the room entirely and let the beams play the crowd — every light is a person who never arrives.",
+      "story": "We had nine hours in the warehouse. Haze settled unevenly whenever the loading door opened, so we stopped fighting it and timed the big chorus shots to the moment the door was closed and the beams were crisp.",
+      "responsibilities": [
+        "Visual treatment with the director",
+        "Camera and lighting design",
+        "Lens selection",
+        "Colour supervision"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "ARRI Alexa Mini LF"
+        },
+        {
+          "label": "Lenses",
+          "value": "Atlas Orion 2x anamorphic"
+        },
+        {
+          "label": "Lighting",
+          "value": "9 moving heads, 2 hazers"
+        },
+        {
+          "label": "Shoot",
+          "value": "1 day"
+        }
+      ],
+      "equipment": "Alexa Mini LF · Atlas Orion · Easyrig",
+      "credits": [
+        {
+          "role": "Director",
+          "name": "Marta Leal"
+        },
+        {
+          "role": "DP",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Gaffer",
+          "name": "Rui Matos"
+        },
+        {
+          "role": "Colourist",
+          "name": "Ninth Wave Films"
+        },
+        {
+          "role": "Artist",
+          "name": "Ilha"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/music-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/music-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/music-3.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/event-2.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "salt-hours",
+      "type": "film",
+      "category": "short-film",
+      "featured": true,
+      "title": "Salt Hours",
+      "year": 2024,
+      "location": "Alentejo coast, Portugal",
+      "client": "Ninth Wave Films",
+      "role": "Director of photography",
+      "duration": "18:20",
+      "summary": "A night drive along the coast road, and a father and son who cannot say what they came to say.",
+      "cover": "/media/img/road-1.jpg",
+      "video": "/media/video/short-film.mp4",
+      "overview": "An eighteen-minute short film shot over five nights on a closed stretch of coastal road. Six official festival selections in 2024–25.",
+      "concept": "The car is the only safe room in the film. Outside, the dark is total; inside, the dashboard light is the only warmth. We shaped the whole look around that contrast.",
+      "story": "Real headlights were the main source for the exterior wides, so the grip team drove a second car behind ours for every take. We lost the moon on night three and re-blocked the final scene around the oncoming lights of a fishing truck.",
+      "responsibilities": [
+        "Look development",
+        "Camera and lighting",
+        "Car rigging plan",
+        "Final grade with the colourist"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "ARRI Alexa Mini LF"
+        },
+        {
+          "label": "Lenses",
+          "value": "Cooke Panchro/i Classic"
+        },
+        {
+          "label": "Format",
+          "value": "2.39:1"
+        },
+        {
+          "label": "Shoot",
+          "value": "5 nights"
+        }
+      ],
+      "equipment": "Alexa Mini LF · Cooke Panchro · car rig",
+      "credits": [
+        {
+          "role": "Writer & director",
+          "name": "Duarte Fonseca"
+        },
+        {
+          "role": "DP",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Producer",
+          "name": "Ninth Wave Films"
+        },
+        {
+          "role": "Sound",
+          "name": "Pedro Ivo"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/road-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/road-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/interior-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/landscape-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "the-lamp-room",
+      "type": "film",
+      "category": "narrative",
+      "featured": false,
+      "title": "The Lamp Room",
+      "year": 2025,
+      "location": "Porto, Portugal",
+      "client": "Independent feature",
+      "role": "Director of photography",
+      "duration": "96 min",
+      "summary": "A chamber drama set across one winter in a single apartment, lit almost entirely by practical lamps.",
+      "cover": "/media/img/interior-1.jpg",
+      "video": "/media/video/narrative.mp4",
+      "overview": "A low-budget independent feature about a translator caring for her estranged mother. Currently in post-production for a 2026 festival run.",
+      "concept": "Each character owns a colour of light: warm tungsten for the mother, cold window light for the daughter. As they reconcile, the two temperatures slowly mix in the same frame.",
+      "story": "We hid LED strips inside every lampshade on set and dimmed them from an iPad, so the actors could move freely without stands in the room. It gave us 360° freedom in a 70 m² apartment.",
+      "responsibilities": [
+        "Visual language and colour script",
+        "Camera and lighting",
+        "Department head for a crew of 11"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "ARRI Alexa Mini LF"
+        },
+        {
+          "label": "Lenses",
+          "value": "Cooke Panchro/i Classic"
+        },
+        {
+          "label": "Shoot",
+          "value": "24 days"
+        },
+        {
+          "label": "Status",
+          "value": "In post-production"
+        }
+      ],
+      "equipment": "Alexa Mini LF · Cooke Panchro · DMX practicals",
+      "credits": [
+        {
+          "role": "Director",
+          "name": "Helena Prates"
+        },
+        {
+          "role": "DP",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Production design",
+          "name": "Rui Matos"
+        },
+        {
+          "role": "Lead",
+          "name": "Joana Sá"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/interior-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/interior-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/interior-3.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/street-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "motion-studies",
+      "type": "film",
+      "category": "model",
+      "featured": false,
+      "title": "Motion Studies — Amara D.",
+      "year": 2025,
+      "location": "Studio, Lisbon",
+      "client": "Norte Models",
+      "role": "Director & cinematographer",
+      "duration": "1:30",
+      "summary": "A ninety-second motion portfolio that shows how a model walks, turns and holds stillness.",
+      "cover": "/media/img/model-1.jpg",
+      "video": "/media/video/model.mp4",
+      "overview": "A motion portfolio film for an agency’s new board, now used by casting directors in place of a stills-only book.",
+      "concept": "Casting directors want to see movement. We built one grey cyclorama, one soft key and asked Amara to walk the same line twelve ways.",
+      "story": "We shot at 120 fps for the turns and 24 fps for the walks, then cut the two together so the rhythm slows exactly when the eye wants to look.",
+      "responsibilities": [
+        "Direction",
+        "Camera and lighting",
+        "Edit and grade"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Sony FX6, 120 fps"
+        },
+        {
+          "label": "Set",
+          "value": "Grey cyclorama"
+        },
+        {
+          "label": "Shoot",
+          "value": "Half day"
+        }
+      ],
+      "equipment": "Sony FX6 · DJI RS 4 Pro",
+      "credits": [
+        {
+          "role": "Director / DP",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Model",
+          "name": "Amara D."
+        },
+        {
+          "role": "Agency",
+          "name": "Norte Models"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/model-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/model-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/fashion-2.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "woven-in-wool",
+      "type": "film",
+      "category": "fashion-film",
+      "featured": true,
+      "title": "Woven in Wool",
+      "year": 2025,
+      "location": "Porto, Portugal",
+      "client": "Atelier Norte",
+      "role": "Director of photography",
+      "duration": "2:10",
+      "summary": "A fashion film that follows a single coat from loom to street, shot in the same mill as the AW25 campaign.",
+      "cover": "/media/img/fashion-4.jpg",
+      "video": "/media/video/fashion-film.mp4",
+      "overview": "The moving companion to the Atelier Norte AW25 campaign, cut for web, in-store screens and a 30-second social version.",
+      "concept": "Fabric is texture and texture is light. We used raking side light throughout so every weave and fibre stays visible, even in the wides.",
+      "story": "The weaver who makes the label’s cloth agreed to appear on camera for the first time. Her hands at the loom open the film — we shot it in a single unbroken take.",
+      "responsibilities": [
+        "Camera and lighting",
+        "Shot list with the director",
+        "Colour supervision"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "ARRI Alexa Mini LF"
+        },
+        {
+          "label": "Lenses",
+          "value": "Atlas Orion 2x"
+        },
+        {
+          "label": "Versions",
+          "value": "2:10 film, 0:30, 0:15"
+        }
+      ],
+      "equipment": "Alexa Mini LF · Atlas Orion",
+      "credits": [
+        {
+          "role": "Director",
+          "name": "Clara Bastos"
+        },
+        {
+          "role": "DP",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Weaver",
+          "name": "Dona Lurdes"
+        },
+        {
+          "role": "Client",
+          "name": "Atelier Norte"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/fashion-4.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/fashion-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/fashion-3.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/model-1.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "made-slowly",
+      "type": "film",
+      "category": "commercial",
+      "featured": false,
+      "title": "Made Slowly",
+      "year": 2024,
+      "location": "Lisbon, Portugal",
+      "client": "Casa Ofício",
+      "role": "Director of photography",
+      "duration": "0:45",
+      "summary": "A forty-five-second spot for a ceramics studio, cut to the rhythm of the potter’s wheel.",
+      "cover": "/media/img/product-3.jpg",
+      "video": "/media/video/commercial.mp4",
+      "overview": "A brand commercial for Casa Ofício’s first paid campaign, running on social and in a partner cinema’s pre-show.",
+      "concept": "Everything about the brand is patience, so the film never cuts faster than the wheel turns. Macro details of clay and glaze alternate with the finished pieces in still life.",
+      "story": "We shot the glaze pour at 240 fps on a probe lens. It took eleven pours to get one where the drip stopped exactly at the foot of the bottle.",
+      "responsibilities": [
+        "Camera and lighting",
+        "Macro and high-speed unit",
+        "Colour supervision"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Sony FX6, 240 fps"
+        },
+        {
+          "label": "Lenses",
+          "value": "Laowa 24mm probe, 90mm macro"
+        },
+        {
+          "label": "Shoot",
+          "value": "2 days"
+        }
+      ],
+      "equipment": "FX6 · Laowa probe · slider",
+      "credits": [
+        {
+          "role": "Director",
+          "name": "Marta Leal"
+        },
+        {
+          "role": "DP",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Client",
+          "name": "Casa Ofício"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/product-3.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/product-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/lifestyle-3.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "tide-workers",
+      "type": "film",
+      "category": "documentary",
+      "featured": true,
+      "title": "Tide Workers",
+      "year": 2024,
+      "location": "Cox’s Bazar · Sundarbans",
+      "client": "Kite & Anchor",
+      "role": "Cinematographer & co-director",
+      "duration": "27:00",
+      "summary": "A documentary on families whose working lives are set by the tide, filmed over two monsoon seasons.",
+      "cover": "/media/img/desert-1.jpg",
+      "video": "/media/video/documentary.mp4",
+      "overview": "A half-hour observational documentary about salt farmers and honey collectors in coastal Bangladesh, produced for an environmental foundation.",
+      "concept": "No interviews to camera. We filmed routines — the walk out, the work, the walk home — and let the families’ own voices play over the images.",
+      "story": "We lived in the villages for three weeks each season with a two-person crew. The most important footage came on days with no plan, when someone simply said “come with us tomorrow”.",
+      "responsibilities": [
+        "Co-direction",
+        "Camera and sound",
+        "Translation workflow with local producers",
+        "Edit consultation"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Sony FX6"
+        },
+        {
+          "label": "Crew",
+          "value": "2 + local fixers"
+        },
+        {
+          "label": "Filming",
+          "value": "6 weeks over 2 seasons"
+        }
+      ],
+      "equipment": "Sony FX6 · Easyrig · wireless audio",
+      "credits": [
+        {
+          "role": "Co-directors",
+          "name": "Elias Varo, Farhana Kabir"
+        },
+        {
+          "role": "Local producer",
+          "name": "Sajid Hasan"
+        },
+        {
+          "role": "Client",
+          "name": "Kite & Anchor"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/desert-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/desert-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/landscape-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/landscape-5.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "leonor-and-tiago-film",
+      "type": "film",
+      "category": "event-film",
+      "featured": false,
+      "title": "Leonor & Tiago — The Film",
+      "year": 2025,
+      "location": "Sintra, Portugal",
+      "client": "Private commission",
+      "role": "Cinematographer & editor",
+      "duration": "12:40",
+      "summary": "A twelve-minute wedding feature built around the couple’s handwritten vows.",
+      "cover": "/media/img/wedding-3.jpg",
+      "video": "/media/video/event-film.mp4",
+      "overview": "The film companion to the Sintra stills — a short feature for family, plus a three-minute version to share.",
+      "concept": "Their vows were written as letters to each other. We used those letters, read aloud, as the narration that carries the whole film.",
+      "story": "The fog that night made the garden look like a set. Two cameras ran from the first dance to the end of the night, and almost every shot in the last act is lit only by the string lights.",
+      "responsibilities": [
+        "Two-camera coverage",
+        "Audio capture of vows and speeches",
+        "Edit and grade"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "2x Sony FX6"
+        },
+        {
+          "label": "Audio",
+          "value": "Lav + room mics"
+        },
+        {
+          "label": "Versions",
+          "value": "12:40 feature, 3:00 short"
+        }
+      ],
+      "equipment": "2× FX6 · gimbal · wireless audio",
+      "credits": [
+        {
+          "role": "Cinematography & edit",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Second camera",
+          "name": "Inês Moura"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/wedding-3.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/wedding-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/wedding-4.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/event-4.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "slug": "light-writing",
+      "type": "film",
+      "category": "experimental",
+      "featured": false,
+      "title": "Light Writing",
+      "year": 2023,
+      "location": "Teatro Pequeno, Lisbon",
+      "client": "Teatro Pequeno",
+      "role": "Director & cinematographer",
+      "duration": "6:00 loop",
+      "summary": "A six-minute projected loop of in-camera light painting, made for a dance performance.",
+      "cover": "/media/img/streaks-1.jpg",
+      "video": "/media/video/experimental.mp4",
+      "overview": "A visual piece projected behind dancers during a contemporary dance season. Every streak was made in camera with handheld LEDs and long exposures.",
+      "concept": "The choreographer wanted the dancers’ movement to leave a trace. We recorded the same phrases with lights attached to wrists and ankles, then layered the traces into a loop.",
+      "story": "Each sequence is built from hundreds of 2-second exposures shot as a timelapse. Rehearsal days doubled as capture days — the dancers barely noticed the camera.",
+      "responsibilities": [
+        "Concept with the choreographer",
+        "Capture and light rig",
+        "Compositing and projection mapping"
+      ],
+      "production": [
+        {
+          "label": "Camera",
+          "value": "Sony A1 timelapse"
+        },
+        {
+          "label": "Exposures",
+          "value": "3,400 frames"
+        },
+        {
+          "label": "Output",
+          "value": "4K projection loop"
+        }
+      ],
+      "equipment": "Sony A1 · Astera tubes · Resolve Fusion",
+      "credits": [
+        {
+          "role": "Director / DP",
+          "name": "Elias Varo"
+        },
+        {
+          "role": "Choreography",
+          "name": "Teresa Alves"
+        },
+        {
+          "role": "Venue",
+          "name": "Teatro Pequeno"
+        }
+      ],
+      "gallery": [
+        {
+          "photo": "/media/img/streaks-1.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/streaks-2.jpg",
+          "caption": ""
+        },
+        {
+          "photo": "/media/img/concept-1.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
