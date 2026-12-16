@@ -1,5 +1,7 @@
 # Builds the site and publishes it to the gh-pages branch (GitHub Pages)
 # on every push to main — including every Save in Pages CMS.
+# (This repository uses SHA-256 object IDs, so git is called directly
+#  instead of actions/checkout, which only speaks SHA-1.)
 name: Deploy site
 
 on:
@@ -17,19 +19,37 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      REPO_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
     steps:
-      - uses: actions/checkout@v4
+      - name: Get code
+        run: git clone --depth 1 --branch main "$REPO_URL" site
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npm run build
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build
+        working-directory: site
+        run: |
+          npm ci
+          npm run build
         env:
           VITE_BASE: ./
           VITE_FORM_ENDPOINT: ${{ secrets.VITE_FORM_ENDPOINT }}
-      - uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          force_orphan: true
+
+      - name: Publish to gh-pages
+        working-directory: site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add --orphan -b gh-pages-new ../out
+          cp -r dist/. ../out/
+          rm -f ../out/_redirects
+          touch ../out/.nojekyll
+          cd ../out
+          git add -A
+          git commit -q -m "Publish site from ${GITHUB_SHA::12}"
+          git push -f "$REPO_URL" HEAD:gh-pages
